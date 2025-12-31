@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Figtree', 'Sans Serif';
+}
+
+body p {
+    font-size: 16px;
+    font-weight: 500;
+    color: hsl(0, 0%, 7%);
+}
+
+#p_content {
+    color: hsl(0, 0%, 42%);
+}
+
+#date {
+    color: black;
+}
+
+#author, h2 {
+    font-weight: 800;
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    border: thin solid black;
+    box-shadow: black 7px 7px;
+    margin: 30px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.author_card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.author_card img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+#learning_btn {
+    background-color: hsl(47, 88%, 63%);
+    width: 80px;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    font-weight: 800;
+}
